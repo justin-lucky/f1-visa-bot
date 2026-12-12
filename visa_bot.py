@@ -33,7 +33,7 @@ def check_once():
             relative_time = cols[6].lower()
 
             # Trigger only if slots > 0 and reported within the last 5 minutes
-            is_fresh = "just now" in relative_time or any(f"{m} min" in relative_time for m in range(1, 6))
+            is_fresh = "just now" in relative_time or any(f"{m} min" in relative_time for m in range(1, 15))
 
             if slots_count > 0 and is_fresh:
                 slot_type = "Biometrics (OFC/VAC)" if "VAC" in location.upper() else "Consulate Interview"
